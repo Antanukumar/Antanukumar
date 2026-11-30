@@ -1,171 +1,121 @@
-<!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Antanu%20Kumar&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=QA%20Automation%20Engineer%20%7C%20SDET&descAlignY=58&descSize=20" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:1d4ed8&height=150&section=header&text=Antanu%20Kumar&fontSize=46&fontColor=ffffff&fontAlignY=40&desc=QA%20Automation%20Engineer%20%7C%20SDET%20%7C%20Java%20%2B%20Selenium%20%2B%20API%20Testing&descAlignY=68&descSize=17&descColor=dbeafe" width="100%"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=900&lines=Java+%7C+Selenium+%7C+TestNG+%7C+REST+API+Testing;Building+Scalable+Test+Automation+Frameworks;MCA+Graduate+%7C+QA+Intern+Experience;Open+to+QA+%2F+SDET+Opportunities" alt="Typing SVG"/>
+  <a href="mailto:antanuthakur@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-1d4ed8?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/antanu-kumar-ab99752b7/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://leetcode.com/antanukumar9"><img src="https://img.shields.io/badge/LeetCode-Profile-0f172a?style=for-the-badge&logo=leetcode&logoColor=white"/></a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/antanu-kumar-ab99752b7/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://leetcode.com/antanukumar9"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
-  <a href="mailto:antanuthakur@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <img src="https://komarev.com/ghpvc/?username=antanukumar&label=Profile%20Views&color=00b4d8&style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Open%20to-QA%20Automation%20%7C%20SDET%20%7C%20Software%20Test%20Engineer-16a34a?style=flat-square"/>
 </p>
 
 ---
 
-## 👨‍💻 About Me
+## Recruiter Quick View
 
-I'm a **QA Automation Engineer** who enjoys designing clean, maintainable test frameworks for **UI** and **API** testing. I hold a **Master of Computer Applications (MCA)**, have hands-on **industry internship experience**, and combine testing skills with a strong **Java + DSA** foundation.
-
-- 🔭 Building automation frameworks with **Selenium, TestNG and Page Object Model**
-- 🔗 Testing REST APIs with **Postman and REST Assured**
-- ⚙️ Integrating tests into **CI/CD** pipelines with **Maven and Git**
-- 🧠 Practicing **Data Structures & Algorithms in Java**
-- 🎯 Looking for a **QA / SDET role** in a product company
-
----
-
-## 🏆 Achievements
-
-| 🏅 Achievement | 📌 Details |
+| | |
 |---|---|
-| 🥇 **1st Position — Hack Squad Dev** | Won the competition as a team/individual contributor |
-| 💼 **QA Intern — Prodigy Infotech** | Built Selenium WebDriver + TestNG + POM frameworks (Jun – Sep 2025) |
-| 🎓 **MCA — Dr. Shyama Prasad Mukherjee University** | 2023 – 2025 |
-| 🎓 **B.Sc IT — Marwari College, Ranchi** | 2020 – 2023 |
-| 📜 **Certified — Software Testing Training (QSpider)** | Manual & Automation Testing, Core Java, Selenium, TestNG, SQL, API Testing |
-| 🤝 **Community — Google Developer Group (GDG) Ranchi** | Active in community initiatives |
-| 🤝 **Community — Eklavya** | Contributed to community initiatives |
+| **Target Roles** | QA Automation Engineer, SDET, Software Test Engineer |
+| **Experience** | QA Intern (Jun – Sep 2025): Selenium + TestNG + POM frameworks |
+| **Core Stack** | Java, Selenium WebDriver, TestNG, REST Assured, Postman, Maven, Git |
+| **Testing Scope** | UI Automation, API Automation, Manual Testing, Regression, Data-Driven Testing |
+| **Education** | MCA, Dr. Shyama Prasad Mukherjee University (2023 – 2025) |
+| **Certification** | Software Testing Training, QSpider (Manual + Automation, Core Java, Selenium, TestNG, SQL, API Testing) |
+| **Proof of Work** | [QKart (UI framework)](#qkart--ui-automation-framework) · [QTrip (API framework)](#qtrip--rest-api-testing-framework) |
+| **Contact** | antanuthakur@gmail.com |
 
 ---
 
-## 💼 Experience
+## What I Bring to Your Team
 
-**QA Intern — Prodigy Infotech** &nbsp;|&nbsp; *June 2025 – Sep 2025*
+- **Framework engineering, not just scripts.** I build layered automation frameworks (Page Object Model, reusable utilities, data-driven design) that stay maintainable as the product grows.
+- **Full-stack test coverage.** I automate both the UI (Selenium) and the backend (REST Assured / Postman), and validate data with SQL.
+- **Developer-grade fundamentals.** Strong Java and DSA practice, version control with Git, and builds with Maven, so I can read, review and contribute to production code.
+- **Delivery mindset.** Tests that plug into CI/CD, produce clear reports, and catch regressions before release.
+
+---
+
+## Experience
+
+### QA Intern, Prodigy Infotech
+*June 2025 – September 2025*
 
 - Designed and built UI automation frameworks using **Selenium WebDriver, TestNG and Page Object Model**
-- Implemented **data-driven testing** to cover multiple test scenarios from a single script
-- Worked with **Git and Maven** for version control and build management
+- Implemented **data-driven testing** so one script covers many scenarios
+- Managed builds and version control with **Maven and Git**
+- Wrote test cases, reported defects and ran regression cycles
 
 ---
 
-## 🛠️ Tech Stack
+## Featured Projects
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,js,mysql,git,github,maven,postman,vscode,idea,eclipse&perline=11"/>
-</p>
+### QKart: UI Automation Framework
+End-to-end automation for an e-commerce web application.
+
+- **Stack:** Java, Selenium WebDriver, TestNG, Page Object Model, Maven
+- Data-driven execution from external test data
+- Reusable utilities and a clean, layered project structure
+- Covers key user flows: login, search, cart and checkout
+
+### QTrip: REST API Testing Framework
+Backend API validation for a travel platform.
+
+- **Stack:** Java, REST Assured, Postman, TestNG
+- Request and response validation (status codes, schema, payload)
+- Positive and negative scenarios
+- Modular, reusable test design
+
+> Source code for both projects is available in my pinned repositories.
+
+---
+
+## Technical Skills
 
 | Area | Skills |
 |---|---|
 | **Languages** | Java, Python, SQL, JavaScript |
 | **UI Automation** | Selenium WebDriver, TestNG, Page Object Model, Data-Driven Testing |
-| **API Testing** | REST API Testing, Postman, REST Assured |
-| **Build & CI/CD** | Maven, Git, GitHub, CI/CD basics |
-| **Testing** | Manual Testing, Test Cases, Bug Reporting, Regression Testing |
+| **API Testing** | REST API Testing, REST Assured, Postman |
+| **Build & CI/CD** | Maven, Git, GitHub, CI/CD fundamentals |
+| **Manual Testing** | Test Case Design, Bug Reporting, Regression Testing, Test Planning |
 | **Database** | SQL queries, Data validation |
+| **Tools** | IntelliJ IDEA, Eclipse, VS Code |
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,js,mysql,git,github,maven,postman,vscode,idea,eclipse&perline=11&theme=light"/>
+</p>
 
 ---
 
-## 📂 Featured Projects
+## Education & Achievements
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🛒 QKart — UI Automation Framework
-E-commerce web application test automation.
-
-- Selenium WebDriver + Java
-- TestNG + Page Object Model
-- Data-driven test execution
-- Reusable utilities and clean structure
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=java&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
-![TestNG](https://img.shields.io/badge/TestNG-FF6C37?style=flat-square)
-
-</td>
-<td width="50%" valign="top">
-
-### ✈️ QTrip — REST API Testing Framework
-Backend API validation for a travel platform.
-
-- REST API testing with Postman / REST Assured
-- Request and response validation
-- Positive and negative scenarios
-- Modular test design
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=java&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![REST](https://img.shields.io/badge/REST--API-0052CC?style=flat-square)
-
-</td>
-</tr>
-</table>
-
-> 📌 Add the repo links to your pinned repositories so recruiters can open the code directly.
+- **MCA**, Dr. Shyama Prasad Mukherjee University (2023 – 2025)
+- **B.Sc IT**, Marwari College, Ranchi (2020 – 2023)
+- **1st Position**, Hack Squad Dev
+- Active community contributor: **Google Developer Group (GDG) Ranchi** and **Eklavya**
 
 ---
 
-## 🧩 Currently Working On
+## Currently Building
 
-- 🔨 Expanding my automation frameworks with reporting and CI/CD
-- 📚 Solving **DSA problems in Java**
-- 🧪 Strengthening **API automation** skills
-- 🎤 Preparing for **QA / SDET interviews**
+- Reporting and CI/CD integration for my automation frameworks
+- Docker and Jenkins based test pipelines
+- Daily DSA practice in Java
 
 ---
 
-## 📊 GitHub Stats
+## Let's Connect
 
-<!-- <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=antanukumar&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=antanukumar&layout=compact&theme=tokyonight&hide_border=true"/>
+I'm actively looking for **QA Automation / SDET** opportunities. If you're hiring, the fastest way to reach me is email.
+
+<p align="center">
+  <a href="mailto:antanuthakur@gmail.com"><img src="https://img.shields.io/badge/Email-antanuthakur%40gmail.com-1d4ed8?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/antanu-kumar-ab99752b7/"><img src="https://img.shields.io/badge/LinkedIn-antanu--kumar-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=antanukumar&theme=tokyonight&hide_border=true"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=antanukumar&theme=tokyo-night&hide_border=true"/>
-</p> -->
-
----
-
-## 🏆 GitHub Trophies
-
-<!-- <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=antanukumar&theme=tokyonight&no-frame=true&no-bg=true&column=7&row=2&margin-w=15&margin-h=15&rank=-C,-B,-A,-S,-SS,-SSS,-AAA,-AA"/>
-</p> -->
-
----
-
-## 🎯 Goals
-
-- [x] Complete MCA
-- [x] Complete QA internship
-- [x] Build UI and API automation frameworks
-- [x] Win a hackathon / competition
-- [x]  Land an **SDET / QA Automation** role in a product company
-- [x] Build more frameworks with Docker + Jenkins
-- [x] Contribute to open source
-
----
-
-## 💬 Mindset
-
-> *"Quality is not an act, it is a habit — and good test automation is engineering, not just testing."*
-
----
-
-<p align="center">
-  <b>⭐ Thanks for visiting! Feel free to connect or reach out for opportunities.</b>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1d4ed8,100:0f172a&height=50&section=footer" width="100%"/>
 </p>
